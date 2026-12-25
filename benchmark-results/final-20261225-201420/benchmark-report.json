@@ -1,0 +1,240 @@
+﻿{
+    "machineAndConfiguration":  {
+                                    "capturedAt":  "2026-12-25T20:14:20.6300686+05:30",
+                                    "operatingSystem":  "Microsoft Windows 11 Home Single Language",
+                                    "processor":  "13th Gen Intel(R) Core(TM) i5-13420H",
+                                    "logicalProcessors":  12,
+                                    "physicalMemoryBytes":  16824262656,
+                                    "javaVersion":  "\"24.0.2\"",
+                                    "duration":  "20s",
+                                    "rateLimitOverride":  "1000000 per minute per key",
+                                    "k6":  "grafana/k6:1.8.3",
+                                    "nginx":  "nginx:1.31.11-alpine; round-robin",
+                                    "mysql":  "mysql:8.4; existing Compose service",
+                                    "redis":  "redis:7.4-alpine; existing Compose service; no persistence"
+                                },
+    "scenario":  "Normal API performance; valid keys; high limit; one final run per VU/topology point",
+    "rawApiKeysIncluded":  false,
+    "requestTimeout":  "10s (unchanged; prior evidence showed k6 transport timeouts at this setting and no server-side 5xx failures)",
+    "unexpectedHttpErrors":  0,
+    "transportTimeouts":  10,
+    "bothInstancesReceivedTraffic":  true,
+    "runs":  [
+                 {
+                     "runId":  "single-normal-10vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "single",
+                     "virtualUsers":  10,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  11715,
+                     "requestsPerSecond":  585.4185854355259,
+                     "latencyMs":  {
+                                       "average":  16.694023237814836,
+                                       "p95":  25.09723219999996,
+                                       "p99":  47.05469120000001
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  11715,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  0,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/single-normal-10vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  11716,
+                     "instanceTwoRequests":  0
+                 },
+                 {
+                     "runId":  "single-normal-50vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "single",
+                     "virtualUsers":  50,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  13139,
+                     "requestsPerSecond":  654.6026855629636,
+                     "latencyMs":  {
+                                       "average":  75.07187695715042,
+                                       "p95":  154.1159084,
+                                       "p99":  218.39635047999997
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  13133,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  6,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/single-normal-50vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  13134,
+                     "instanceTwoRequests":  0
+                 },
+                 {
+                     "runId":  "single-normal-100vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "single",
+                     "virtualUsers":  100,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  10470,
+                     "requestsPerSecond":  519.7288211416399,
+                     "latencyMs":  {
+                                       "average":  190.16163645673427,
+                                       "p95":  383.1177433499999,
+                                       "p99":  553.2698117599994
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  10470,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  0,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/single-normal-100vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  10471,
+                     "instanceTwoRequests":  0
+                 },
+                 {
+                     "runId":  "two-normal-10vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "two",
+                     "virtualUsers":  10,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  10198,
+                     "requestsPerSecond":  509.6241917950998,
+                     "latencyMs":  {
+                                       "average":  19.242898247793637,
+                                       "p95":  31.33115565,
+                                       "p99":  82.97781002000012
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  10198,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  0,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/two-normal-10vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  5098,
+                     "instanceTwoRequests":  5102
+                 },
+                 {
+                     "runId":  "two-normal-50vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "two",
+                     "virtualUsers":  50,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  11823,
+                     "requestsPerSecond":  589.6158202547937,
+                     "latencyMs":  {
+                                       "average":  83.08457547906637,
+                                       "p95":  158.52026479999998,
+                                       "p99":  215.1826715400002
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  11823,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  0,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/two-normal-50vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  5913,
+                     "instanceTwoRequests":  5912
+                 },
+                 {
+                     "runId":  "two-normal-100vu",
+                     "scenario":  "normal",
+                     "authCase":  "valid",
+                     "topology":  "two",
+                     "virtualUsers":  100,
+                     "duration":  "20s",
+                     "repetition":  1,
+                     "requestCount":  11661,
+                     "requestsPerSecond":  397.07852224222324,
+                     "latencyMs":  {
+                                       "average":  171.93898007160632,
+                                       "p95":  357.612568,
+                                       "p99":  499.7764693999988
+                                   },
+                     "rateLimitRejectionLatencyMs":  {
+                                                         "count":  0,
+                                                         "average":  0,
+                                                         "p95":  0,
+                                                         "p99":  0
+                                                     },
+                     "responseCounts":  {
+                                            "http200":  11657,
+                                            "http401":  0,
+                                            "http429":  0,
+                                            "http503":  0,
+                                            "otherHttp":  0
+                                        },
+                     "transportTimeoutCount":  4,
+                     "unexpectedHttpErrorCount":  0,
+                     "unexpectedHttpErrorRatePercent":  0,
+                     "rawSummaryFile":  "/work/benchmark-results/final-20261225-201420/raw/two-normal-100vu.json",
+                     "k6ExitCode":  0,
+                     "instanceOneRequests":  5829,
+                     "instanceTwoRequests":  5830
+                 }
+             ]
+}

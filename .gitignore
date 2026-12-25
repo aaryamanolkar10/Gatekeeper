@@ -1,0 +1,46 @@
+# Java and Maven build output
+target/
+build/
+out/
+*.class
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Visual Studio Code and Eclipse
+.vscode/
+*.code-workspace
+.classpath
+.project
+.settings/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+credentials*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Logs, OS files, and local databases
+*.log
+.DS_Store
+Thumbs.db
+data/
+*.mv.db
+*.trace.db
+*.lck
+
+# Keep benchmark summaries and raw k6 JSON; omit duplicate normalized runs and console logs.
+benchmark-results/**/runs/
+benchmark-results/**/k6-logs/
